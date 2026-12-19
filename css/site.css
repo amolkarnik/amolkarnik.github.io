@@ -521,3 +521,5 @@ p { margin: 0; }
   white-space: nowrap;
   border: 0;
 }
+
+.pill.ai { color: #5B4BA8; background: #EEE9FF; }
