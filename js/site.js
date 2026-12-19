@@ -1,3 +1,19 @@
+// App rows: each row is a button that will open or close the drawer below it.
+(function () {
+  document.querySelectorAll('.app-row').forEach(function (btn) {
+    var drawer = document.getElementById(btn.getAttribute('aria-controls'));
+    btn.addEventListener('click', function () {
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      drawer.hidden = open;
+    });
+  });
+  // A link to #<app-id> will open that app's drawer.
+  var id = location.hash.slice(1);
+  var row = id && document.querySelector('#' + CSS.escape(id) + ' .app-row');
+  if (row) row.click();
+})();
+
 // Screenshot lightbox. Each app row's thumbnail buttons open a dialog with the
 // larger image. Previous and next stay inside the same app. Esc closes (the
 // native <dialog> handles it), and the left and right arrow keys move.

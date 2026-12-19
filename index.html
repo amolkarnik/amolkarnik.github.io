@@ -5,213 +5,164 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Apps by Amol</title>
   <meta name="description" content="Small iPhone, iPad and Mac apps that each do one thing well. No data collected, no accounts and no ads.">
-  <meta name="theme-color" content="#FAF8FF">
+  <meta name="theme-color" content="#FBF8F1">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
 <a class="skip-link" href="#apps">Skip to the apps</a>
 <div class="wrap">
   <header class="site-header">
-    <a class="brand" href="./"><span class="brand-mark"><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5B4BA8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg></span>Apps by Amol</a>
-    <nav class="site-nav" aria-label="Main">
-      <ul>
-        <li><a href="#apps">Apps</a></li>
-        <li><a href="#privacy">Privacy</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
+    <a class="brand" href="./">Apps by Amol</a>
+    <nav aria-label="Main"><a href="#apps">Apps</a><span aria-hidden="true"> · </span><a href="#about">About</a></nav>
   </header>
 
-  <main class="main" id="main">
-  <section class="hero" aria-labelledby="hero-title">
-    <span class="pill-hero">iPhone, iPad and Mac</span>
-    <h1 id="hero-title">Small apps that do one thing well.</h1>
-    <p>AI lets me take a real problem from my daily life and solve it well. Each app does one thing and only one thing, and does it well. That is what makes it useful. I build these to make my life a little bit easier, one app at a time.</p>
-  </section>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title">Small apps that<br>do one thing well.</h1>
+      <p>AI lets me take a real problem from my daily life and solve it well. Each app does one thing and only one thing, and does it well. I build these to make my life a little bit easier, one app at a time.</p>
+    </section>
 
-  <section id="privacy" class="section" aria-labelledby="privacy-title">
-    <h2 id="privacy-title" class="visually-hidden">Privacy</h2>
-    <div class="privacy">
-      <div class="privacy-card lavender">
-        <svg aria-hidden="true" focusable="false" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#5B4BA8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
-        <h3>No data collected</h3>
-        <p>No analytics and no tracking. None of the apps include an analytics or tracking SDK.</p>
-      </div>
-      <div class="privacy-card mint">
-        <svg aria-hidden="true" focusable="false" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2E7D57" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18"/><path d="M8.5 16.5a5 5 0 0 1 7 0"/><path d="M5 12.9a10 10 0 0 1 4.2-2.6"/><circle cx="12" cy="20" r=".6"/></svg>
-        <h3>No servers of mine</h3>
-        <p>The apps will not send your data to a server I run. Apps that sync will use your own iCloud account.</p>
-      </div>
-      <div class="privacy-card peach">
-        <svg aria-hidden="true" focusable="false" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#A4481F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/><path d="M4 4l16 16"/></svg>
-        <h3>No accounts, no ads</h3>
-        <p>None of the apps need an account or a sign-in, and none of them show ads.</p>
-      </div>
-    </div>
-  </section>
+    <ul class="privacy" aria-label="Privacy">
+      <li><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><span>No data collected</span></li>
+      <li><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18"/><path d="M8.5 16.5a5 5 0 0 1 7 0"/><path d="M5 12.9a10 10 0 0 1 4.2-2.6"/><circle cx="12" cy="20" r=".6"/></svg><span>No servers of mine</span></li>
+      <li><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/><path d="M4 4l16 16"/></svg><span>No accounts, no ads</span></li>
+    </ul>
 
-  <section id="apps" class="section" aria-labelledby="apps-title">
-    <h2 id="apps-title">The apps</h2>
-    <ul class="app-list">
+    <section id="apps" aria-labelledby="apps-title">
+      <h2 id="apps-title" class="label">The apps</h2>
+      <ul class="app-list">
       <li class="app" id="grand-prix-schedules" data-app="Grand Prix Schedules">
-        <div class="app-text">
-          <div class="app-head">
-            <img class="app-icon" src="img/icons/grand-prix-schedules-256.png" srcset="img/icons/grand-prix-schedules-256.png 256w, img/icons/grand-prix-schedules-512.png 512w" sizes="52px" width="52" height="52" alt="">
-            <div class="app-title">
-              <div class="app-title-line">
-                <h3>Grand Prix Schedules</h3>
-                <ul class="pills" aria-label="Platforms and status"><li class="pill">iPhone</li><li class="pill">iPad</li><li class="pill live">On the App Store</li></ul>
-              </div>
-              <p class="subtitle">Motorsport schedules widget</p>
-            </div>
+        <h3 class="app-h"><button type="button" class="app-row" aria-expanded="false" aria-controls="grand-prix-schedules-drawer">
+          <img class="app-icon" src="img/icons/grand-prix-schedules-256.png" width="76" height="76" alt="">
+          <span class="app-main"><span class="app-name-line"><span class="app-name">Grand Prix Schedules</span></span><span class="app-line">Race session times for F1, MotoGP, IndyCar and IMSA, in your own time zone.</span></span>
+          <span class="visually-hidden">Runs on iPhone and iPad.</span><span class="devices" aria-hidden="true"><span class="dev"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.6"/><path d="M10.5 5h3"/></svg><span class="dev-label">iPhone</span></span><span class="dev"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2.5" width="16" height="19" rx="2.4"/><circle cx="12" cy="18.6" r=".5"/></svg><span class="dev-label">iPad</span></span></span>
+          <span class="chev"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button></h3>
+        <div class="drawer" id="grand-prix-schedules-drawer" hidden>
+          <div class="drawer-text">
+          <p class="story">Races and qualifying sessions often run overnight, so it is easy to forget and run into a spoiler on a weekend morning. Grand Prix Schedules will show the next session on your Home Screen and Lock Screen, with a countdown, so you know what is on before you open any news.</p>
+          <ul class="details"><li>Widgets for the Home Screen and Lock Screen, with a countdown</li><li>Times in your own time zone</li><li>Works fully offline</li><li>2027 schedules marked as preliminary</li></ul>
+          <p class="foot">Unofficial and not affiliated with Formula 1, MotoGP, IndyCar or IMSA.</p>
+          <p class="net"><svg aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18"/><path d="M8.5 16.5a5 5 0 0 1 7 0"/><path d="M5 12.9a10 10 0 0 1 4.2-2.6"/><circle cx="12" cy="20" r=".6"/></svg><span>Works fully offline · No data collected</span></p>
+          <div class="badges"><a class="badge-link" href="https://apps.apple.com/us/app/grand-prix-schedules/id6770622243"><img src="img/badges/download-on-the-app-store-black.svg" width="120" height="40" alt="Download Grand Prix Schedules on the App Store"></a></div>
+          <p class="page-links"><a href="https://amolkarnik.github.io/gp-schedules/privacy">Privacy policy<span class="visually-hidden"> for Grand Prix Schedules</span></a> · <a href="https://amolkarnik.github.io/gp-schedules/support">Support<span class="visually-hidden"> for Grand Prix Schedules</span></a></p>
           </div>
-          <p class="blurb"><strong>Races and qualifying sessions often run overnight, so it is easy to forget and run into a spoiler on a weekend morning.</strong> Widgets on the Home Screen and Lock Screen will show the next F1, MotoGP, IndyCar and IMSA session in your own time zone, with a countdown.</p>
-          <p class="net orange"><svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18"/><path d="M8.5 16.5a5 5 0 0 1 7 0"/><path d="M5 12.9a10 10 0 0 1 4.2-2.6"/><circle cx="12" cy="20" r=".6"/></svg><span>Works fully offline · No data collected</span></p>
-          <p class="disclaimer">Grand Prix Schedules is unofficial and is not associated with Formula 1, MotoGP, IndyCar, IMSA or their parent companies. F1, FORMULA 1, GRAND PRIX and related marks are trademarks of Formula One Licensing B.V.</p>
+          <ul class="thumbs" aria-label="Grand Prix Schedules screenshots"><li><button type="button" class="thumb" data-full="img/shots/grand-prix-schedules-1.jpg" data-alt="Home Screen with three medium widgets: next races, the MotoGP Japanese GP sessions, and F1 United States sessions with a countdown" aria-label="Enlarge Grand Prix Schedules screenshot 1 of 3"><img src="img/shots/grand-prix-schedules-1-thumb.jpg" width="84" height="182" alt="" loading="lazy"></button></li><li><button type="button" class="thumb" data-full="img/shots/grand-prix-schedules-2.jpg" data-alt="Home Screen in dark mode with medium and small widgets" aria-label="Enlarge Grand Prix Schedules screenshot 2 of 3"><img src="img/shots/grand-prix-schedules-2-thumb.jpg" width="84" height="182" alt="" loading="lazy"></button></li><li><button type="button" class="thumb" data-full="img/shots/grand-prix-schedules-3.jpg" data-alt="Session times for the Singapore Grand Prix in the app" aria-label="Enlarge Grand Prix Schedules screenshot 3 of 3"><img src="img/shots/grand-prix-schedules-3-thumb.jpg" width="84" height="182" alt="" loading="lazy"></button></li></ul>
         </div>
-        <div class="badges"><a class="badge-link" href="https://apps.apple.com/us/app/grand-prix-schedules/id6770622243"><img src="img/badges/download-on-the-app-store-black.svg" width="120" height="40" alt="Download Grand Prix Schedules on the App Store"></a></div>
-        <ul class="thumbs" aria-label="Grand Prix Schedules screenshots"><li><button type="button" class="thumb" data-full="img/shots/grand-prix-schedules-1.jpg" data-alt="Home Screen with three medium widgets: next races, the MotoGP Japanese GP sessions, and F1 United States sessions with a countdown" aria-label="Enlarge Grand Prix Schedules screenshot 1 of 3"><img src="img/shots/grand-prix-schedules-1-thumb.jpg" width="132" height="287" alt="" loading="lazy"></button></li><li><button type="button" class="thumb" data-full="img/shots/grand-prix-schedules-2.jpg" data-alt="Home Screen in dark mode with medium and small widgets" aria-label="Enlarge Grand Prix Schedules screenshot 2 of 3"><img src="img/shots/grand-prix-schedules-2-thumb.jpg" width="132" height="287" alt="" loading="lazy"></button></li><li><button type="button" class="thumb" data-full="img/shots/grand-prix-schedules-3.jpg" data-alt="Session times for the Singapore Grand Prix in the app" aria-label="Enlarge Grand Prix Schedules screenshot 3 of 3"><img src="img/shots/grand-prix-schedules-3-thumb.jpg" width="132" height="287" alt="" loading="lazy"></button></li></ul>
       </li>
       <li class="app" id="ampliwidgets" data-app="AmpliWidgets">
-        <div class="app-text">
-          <div class="app-head">
-            <img class="app-icon" src="img/icons/ampliwidgets-256.png" srcset="img/icons/ampliwidgets-256.png 256w, img/icons/ampliwidgets-512.png 512w" sizes="52px" width="52" height="52" alt="">
-            <div class="app-title">
-              <div class="app-title-line">
-                <h3>AmpliWidgets</h3>
-                <ul class="pills" aria-label="Platforms and status"><li class="pill">iPhone</li><li class="pill live">On the App Store</li></ul>
-              </div>
-              <p class="subtitle">AV receiver remote and widgets</p>
-            </div>
+        <h3 class="app-h"><button type="button" class="app-row" aria-expanded="false" aria-controls="ampliwidgets-drawer">
+          <img class="app-icon" src="img/icons/ampliwidgets-256.png" width="76" height="76" alt="">
+          <span class="app-main"><span class="app-name-line"><span class="app-name">AmpliWidgets</span></span><span class="app-line">One-tap controls for your Marantz or Denon AV receiver.</span></span>
+          <span class="visually-hidden">Runs on iPhone.</span><span class="devices" aria-hidden="true"><span class="dev"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.6"/><path d="M10.5 5h3"/></svg><span class="dev-label">iPhone</span></span></span>
+          <span class="chev"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button></h3>
+        <div class="drawer" id="ampliwidgets-drawer" hidden>
+          <div class="drawer-text">
+          <p class="story">Changing the volume or input means finding the remote or waiting on a slow receiver app. AmpliWidgets will put power, volume, mute and input controls on your Home Screen, Lock Screen and Control Center, one tap each.</p>
+          <ul class="details"><li>Works with Marantz and Denon receivers</li><li>Zone 2 controls that change only Zone 2</li><li>Finds your receiver on your home network</li><li>No account or login</li></ul>
+          <p class="foot">Not affiliated with Marantz or Denon.</p>
+          <p class="net"><svg aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7"/><path d="M6 10v10h12V10"/></svg><span>Talks only to your receiver on your home network · No data collected</span></p>
+          <div class="badges"><a class="badge-link" href="https://apps.apple.com/us/app/ampliwidgets/id6825939703"><img src="img/badges/download-on-the-app-store-black.svg" width="120" height="40" alt="Download AmpliWidgets on the App Store"></a></div>
+          <p class="page-links"><a href="https://amolkarnik.github.io/ampli-widgets/privacy">Privacy policy<span class="visually-hidden"> for AmpliWidgets</span></a> · <a href="https://amolkarnik.github.io/ampli-widgets/support">Support<span class="visually-hidden"> for AmpliWidgets</span></a></p>
           </div>
-          <p class="blurb"><strong>Changing the volume or input means finding the remote or waiting on a slow receiver app.</strong> Widgets and Control Center buttons will control power, volume, mute and inputs on Marantz and Denon receivers with one tap.</p>
-          <p class="net purple"><svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7"/><path d="M6 10v10h12V10"/></svg><span>Talks only to your receiver on your home network · No data collected</span></p>
-          <p class="disclaimer">Marantz and Denon are registered trademarks of their respective owners. AmpliWidgets is an independent app and is not affiliated with, endorsed by or sponsored by Marantz, Denon, Sound United or Masimo.</p>
+          <ul class="thumbs" aria-label="AmpliWidgets screenshots"><li><button type="button" class="thumb" data-full="img/shots/ampliwidgets-1.jpg" data-alt="The remote console with volume, input source and sound mode controls" aria-label="Enlarge AmpliWidgets screenshot 1 of 3"><img src="img/shots/ampliwidgets-1-thumb.jpg" width="84" height="182" alt="" loading="lazy"></button></li><li><button type="button" class="thumb" data-full="img/shots/ampliwidgets-2.jpg" data-alt="Home Screen with five small receiver widgets" aria-label="Enlarge AmpliWidgets screenshot 2 of 3"><img src="img/shots/ampliwidgets-2-thumb.jpg" width="84" height="182" alt="" loading="lazy"></button></li><li><button type="button" class="thumb" data-full="img/shots/ampliwidgets-3.jpg" data-alt="Home Screen with three medium receiver widgets" aria-label="Enlarge AmpliWidgets screenshot 3 of 3"><img src="img/shots/ampliwidgets-3-thumb.jpg" width="84" height="182" alt="" loading="lazy"></button></li></ul>
         </div>
-        <div class="badges"><a class="badge-link" href="https://apps.apple.com/us/app/ampliwidgets/id6825939703"><img src="img/badges/download-on-the-app-store-black.svg" width="120" height="40" alt="Download AmpliWidgets on the App Store"></a></div>
-        <ul class="thumbs" aria-label="AmpliWidgets screenshots"><li><button type="button" class="thumb" data-full="img/shots/ampliwidgets-1.jpg" data-alt="The remote console with volume, input source and sound mode controls" aria-label="Enlarge AmpliWidgets screenshot 1 of 3"><img src="img/shots/ampliwidgets-1-thumb.jpg" width="132" height="287" alt="" loading="lazy"></button></li><li><button type="button" class="thumb" data-full="img/shots/ampliwidgets-2.jpg" data-alt="Home Screen with five small receiver widgets" aria-label="Enlarge AmpliWidgets screenshot 2 of 3"><img src="img/shots/ampliwidgets-2-thumb.jpg" width="132" height="287" alt="" loading="lazy"></button></li><li><button type="button" class="thumb" data-full="img/shots/ampliwidgets-3.jpg" data-alt="Home Screen with three medium receiver widgets" aria-label="Enlarge AmpliWidgets screenshot 3 of 3"><img src="img/shots/ampliwidgets-3-thumb.jpg" width="132" height="287" alt="" loading="lazy"></button></li></ul>
       </li>
       <li class="app" id="tenfory" data-app="Tenfory">
-        <div class="app-text">
-          <div class="app-head">
-            <img class="app-icon" src="img/icons/tenfory-256.png" srcset="img/icons/tenfory-256.png 256w, img/icons/tenfory-512.png 512w" sizes="52px" width="52" height="52" alt="">
-            <div class="app-title">
-              <div class="app-title-line">
-                <h3>Tenfory</h3>
-                <ul class="pills" aria-label="Platforms and status"><li class="pill">iPhone</li><li class="pill">iPad</li><li class="pill">Mac</li><li class="pill ai">AI</li><li class="pill live">On the App Store</li></ul>
-              </div>
-              <p class="subtitle">Income and taxes, year over year</p>
-            </div>
+        <h3 class="app-h"><button type="button" class="app-row" aria-expanded="false" aria-controls="tenfory-drawer">
+          <img class="app-icon" src="img/icons/tenfory-256.png" width="76" height="76" alt="">
+          <span class="app-main"><span class="app-name-line"><span class="app-name">Tenfory</span><span class="pills"><span class="pill ask" title="Ask uses your own Apple Private Cloud Compute"><svg aria-hidden="true" focusable="false" class="sparkle" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3c.6 4.6 3.4 7.4 8 8-4.6.6-7.4 3.4-8 8-.6-4.6-3.4-7.4-8-8 4.6-.6 7.4-3.4 8-8z"/><path d="M19 2.5c.2 1.3.9 2 2.2 2.2-1.3.2-2 .9-2.2 2.2-.2-1.3-.9-2-2.2-2.2 1.3-.2 2-.9 2.2-2.2z"/></svg>Ask</span><span class="pill">US only</span></span></span><span class="app-line">Your income, taxes and 401(k) savings, year over year.</span></span>
+          <span class="visually-hidden">Runs on iPhone, iPad and Mac.</span><span class="devices" aria-hidden="true"><span class="dev"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.6"/><path d="M10.5 5h3"/></svg><span class="dev-label">iPhone</span></span><span class="dev"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2.5" width="16" height="19" rx="2.4"/><circle cx="12" cy="18.6" r=".5"/></svg><span class="dev-label">iPad</span></span><span class="dev"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4" width="17" height="11.5" rx="1.6"/><path d="M1.5 19.5h21"/><path d="M9.5 15.5l-.6 4M14.5 15.5l.6 4"/></svg><span class="dev-label">Mac</span></span></span>
+          <span class="chev"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button></h3>
+        <div class="drawer" id="tenfory-drawer" hidden>
+          <div class="drawer-text">
+          <p class="story">Tax returns are one PDF per year, so it is hard to see how income, taxes and 401(k) savings changed. Tenfory will read your filed Form 1040, W-2s and 1099s on your device and show the years side by side.</p>
+          <ul class="details"><li>Where each $100 of income went</li><li>Effective tax rate and 401(k) room left</li><li>Checks each return against the form&#x27;s own arithmetic</li><li>A PDF report for a financial advisor</li><li>Ask will answer questions about your own numbers</li></ul>
+          <p class="foot">Available in the US only. Tenfory gives no tax advice and does not file returns.</p>
+          <p class="net"><svg aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 0 1-.6-8 6 6 0 0 1 11.5 1.5A3.5 3.5 0 0 1 17.5 18z"/><rect x="10" y="12" width="4" height="4" rx="1"/></svg><span>Ask uses your own Apple Private Cloud Compute · No data collected</span></p>
+          <div class="badges"><a class="badge-link" href="https://apps.apple.com/us/app/tenfory/id6835206728"><img src="img/badges/download-on-the-app-store-black.svg" width="120" height="40" alt="Download Tenfory on the App Store"></a><a class="badge-link" href="https://apps.apple.com/us/app/tenfory/id6835206728"><img src="img/badges/download-on-the-mac-app-store-black.svg" width="156" height="40" alt="Download Tenfory on the Mac App Store"></a></div>
+          <p class="page-links"><a href="https://amolkarnik.github.io/tenfory-public/privacy">Privacy policy<span class="visually-hidden"> for Tenfory</span></a> · <a href="https://amolkarnik.github.io/tenfory-public/support">Support<span class="visually-hidden"> for Tenfory</span></a></p>
           </div>
-          <p class="blurb"><strong>Tax returns are one PDF per year, so it is hard to see how income, taxes and 401(k) savings changed.</strong> Tenfory will read your 1040s, W-2s and 1099s on your device and show the years side by side. With Ask, AI will answer questions about your own numbers.</p>
-          <p class="net blue"><svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 0 1-.6-8 6 6 0 0 1 11.5 1.5A3.5 3.5 0 0 1 17.5 18z"/><rect x="10" y="12" width="4" height="4" rx="1"/></svg><span>Ask&#x27;s AI runs on Apple Private Cloud Compute · No data collected</span></p>
+          <ul class="thumbs" aria-label="Tenfory screenshots"><li><button type="button" class="thumb" data-full="img/shots/tenfory-1.jpg" data-alt="Overview with sample data: of every $100 earned, how much went to taxes, retirement and what was left over" aria-label="Enlarge Tenfory screenshot 1 of 3"><img src="img/shots/tenfory-1-thumb.jpg" width="84" height="182" alt="" loading="lazy"></button></li><li><button type="button" class="thumb" data-full="img/shots/tenfory-2.jpg" data-alt="Overview of one year&#x27;s income, taxes and 401(k) savings, with sample data" aria-label="Enlarge Tenfory screenshot 2 of 3"><img src="img/shots/tenfory-2-thumb.jpg" width="84" height="182" alt="" loading="lazy"></button></li><li><button type="button" class="thumb" data-full="img/shots/tenfory-3.jpg" data-alt="Taxes, from gross income to federal tax, with sample data" aria-label="Enlarge Tenfory screenshot 3 of 3"><img src="img/shots/tenfory-3-thumb.jpg" width="84" height="182" alt="" loading="lazy"></button></li></ul>
         </div>
-        <div class="badges"><a class="badge-link" href="https://apps.apple.com/us/app/tenfory/id6835206728"><img src="img/badges/download-on-the-app-store-black.svg" width="120" height="40" alt="Download Tenfory on the App Store"></a><a class="badge-link" href="https://apps.apple.com/us/app/tenfory/id6835206728"><img src="img/badges/download-on-the-mac-app-store-black.svg" width="156" height="40" alt="Download Tenfory on the Mac App Store"></a></div>
-        <ul class="thumbs" aria-label="Tenfory screenshots"><li><button type="button" class="thumb" data-full="img/shots/tenfory-1.jpg" data-alt="Overview with sample data: of every $100 earned, how much went to taxes, retirement and what was left over" aria-label="Enlarge Tenfory screenshot 1 of 3"><img src="img/shots/tenfory-1-thumb.jpg" width="132" height="287" alt="" loading="lazy"></button></li><li><button type="button" class="thumb" data-full="img/shots/tenfory-2.jpg" data-alt="Overview of one year&#x27;s income, taxes and 401(k) savings, with sample data" aria-label="Enlarge Tenfory screenshot 2 of 3"><img src="img/shots/tenfory-2-thumb.jpg" width="132" height="287" alt="" loading="lazy"></button></li><li><button type="button" class="thumb" data-full="img/shots/tenfory-3.jpg" data-alt="Taxes, from gross income to federal tax, with sample data" aria-label="Enlarge Tenfory screenshot 3 of 3"><img src="img/shots/tenfory-3-thumb.jpg" width="132" height="287" alt="" loading="lazy"></button></li></ul>
       </li>
       <li class="app" id="car-service-dashboard" data-app="Car Service Dashboard">
-        <div class="app-text">
-          <div class="app-head">
-            <img class="app-icon" src="img/icons/car-service-dashboard-256.png" srcset="img/icons/car-service-dashboard-256.png 256w, img/icons/car-service-dashboard-512.png 512w" sizes="52px" width="52" height="52" alt="">
-            <div class="app-title">
-              <div class="app-title-line">
-                <h3>Car Service Dashboard</h3>
-                <ul class="pills" aria-label="Platforms and status"><li class="pill">iPhone</li><li class="pill">iPad</li><li class="pill">Mac</li><li class="pill ai">AI</li><li class="pill live">On the App Store</li></ul>
-              </div>
-              <p class="subtitle">Service records and invoices</p>
-            </div>
+        <h3 class="app-h"><button type="button" class="app-row" aria-expanded="false" aria-controls="car-service-dashboard-drawer">
+          <img class="app-icon" src="img/icons/car-service-dashboard-256.png" width="76" height="76" alt="">
+          <span class="app-main"><span class="app-name-line"><span class="app-name">Car Service Dashboard</span><span class="pills"><span class="pill ask" title="Ask uses your own Apple Private Cloud Compute"><svg aria-hidden="true" focusable="false" class="sparkle" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3c.6 4.6 3.4 7.4 8 8-4.6.6-7.4 3.4-8 8-.6-4.6-3.4-7.4-8-8 4.6-.6 7.4-3.4 8-8z"/><path d="M19 2.5c.2 1.3.9 2 2.2 2.2-1.3.2-2 .9-2.2 2.2-.2-1.3-.9-2-2.2-2.2 1.3-.2 2-.9 2.2-2.2z"/></svg>Ask</span><span class="pill">US only</span></span></span><span class="app-line">Your car&#x27;s service history, receipts and spending in one place.</span></span>
+          <span class="visually-hidden">Runs on iPhone, iPad and Mac.</span><span class="devices" aria-hidden="true"><span class="dev"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.6"/><path d="M10.5 5h3"/></svg><span class="dev-label">iPhone</span></span><span class="dev"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2.5" width="16" height="19" rx="2.4"/><circle cx="12" cy="18.6" r=".5"/></svg><span class="dev-label">iPad</span></span><span class="dev"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4" width="17" height="11.5" rx="1.6"/><path d="M1.5 19.5h21"/><path d="M9.5 15.5l-.6 4M14.5 15.5l.6 4"/></svg><span class="dev-label">Mac</span></span></span>
+          <span class="chev"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button></h3>
+        <div class="drawer" id="car-service-dashboard-drawer" hidden>
+          <div class="drawer-text">
+          <p class="story">Service receipts end up in the glovebox, an inbox and a folder of PDFs. Car Service Dashboard will keep each car&#x27;s visits, costs and receipts together, and show what was done and when.</p>
+          <ul class="details"><li>Scan or import invoices, including a whole folder of PDFs</li><li>A timeline and spending view for each car</li><li>Ask will answer questions such as when the last oil change was and what it cost</li><li>Each answer shows the visits it used</li></ul>
+          <p class="foot">Available in the US only.</p>
+          <p class="net"><svg aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 0 1-.6-8 6 6 0 0 1 11.5 1.5A3.5 3.5 0 0 1 17.5 18z"/><rect x="10" y="12" width="4" height="4" rx="1"/></svg><span>Ask uses your own Apple Private Cloud Compute · No data collected</span></p>
+          <div class="badges"><a class="badge-link" href="https://apps.apple.com/us/app/car-service-dashboard/id6826380282"><img src="img/badges/download-on-the-app-store-black.svg" width="120" height="40" alt="Download Car Service Dashboard on the App Store"></a><a class="badge-link" href="https://apps.apple.com/us/app/car-service-dashboard/id6826380282"><img src="img/badges/download-on-the-mac-app-store-black.svg" width="156" height="40" alt="Download Car Service Dashboard on the Mac App Store"></a></div>
+          <p class="page-links"><a href="https://amolkarnik.github.io/car-service-dashboard/privacy">Privacy policy<span class="visually-hidden"> for Car Service Dashboard</span></a> · <a href="https://amolkarnik.github.io/car-service-dashboard/support">Support<span class="visually-hidden"> for Car Service Dashboard</span></a></p>
           </div>
-          <p class="blurb"><strong>Service receipts end up in the glovebox, an inbox and a folder of PDFs.</strong> The app will keep each car&#x27;s service history and spending in one place. With Ask, AI will answer questions such as when the last oil change was and what it cost.</p>
-          <p class="net green"><svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 0 1-.6-8 6 6 0 0 1 11.5 1.5A3.5 3.5 0 0 1 17.5 18z"/><rect x="10" y="12" width="4" height="4" rx="1"/></svg><span>Ask&#x27;s AI runs on Apple Private Cloud Compute · No data collected</span></p>
+          <ul class="thumbs" aria-label="Car Service Dashboard screenshots"><li><button type="button" class="thumb" data-full="img/shots/car-service-dashboard-1.jpg" data-alt="My Garage with two sample cars, their visits and total spending" aria-label="Enlarge Car Service Dashboard screenshot 1 of 3"><img src="img/shots/car-service-dashboard-1-thumb.jpg" width="84" height="182" alt="" loading="lazy"></button></li><li><button type="button" class="thumb" data-full="img/shots/car-service-dashboard-2.jpg" data-alt="Timeline of service visits and spending, with sample data" aria-label="Enlarge Car Service Dashboard screenshot 2 of 3"><img src="img/shots/car-service-dashboard-2-thumb.jpg" width="84" height="182" alt="" loading="lazy"></button></li><li><button type="button" class="thumb" data-full="img/shots/car-service-dashboard-3.jpg" data-alt="Ask, with suggested questions about service history and spending" aria-label="Enlarge Car Service Dashboard screenshot 3 of 3"><img src="img/shots/car-service-dashboard-3-thumb.jpg" width="84" height="182" alt="" loading="lazy"></button></li></ul>
         </div>
-        <div class="badges"><a class="badge-link" href="https://apps.apple.com/us/app/car-service-dashboard/id6826380282"><img src="img/badges/download-on-the-app-store-black.svg" width="120" height="40" alt="Download Car Service Dashboard on the App Store"></a><a class="badge-link" href="https://apps.apple.com/us/app/car-service-dashboard/id6826380282"><img src="img/badges/download-on-the-mac-app-store-black.svg" width="156" height="40" alt="Download Car Service Dashboard on the Mac App Store"></a></div>
-        <ul class="thumbs" aria-label="Car Service Dashboard screenshots"><li><button type="button" class="thumb" data-full="img/shots/car-service-dashboard-1.jpg" data-alt="My Garage with two sample cars, their visits and total spending" aria-label="Enlarge Car Service Dashboard screenshot 1 of 3"><img src="img/shots/car-service-dashboard-1-thumb.jpg" width="132" height="287" alt="" loading="lazy"></button></li><li><button type="button" class="thumb" data-full="img/shots/car-service-dashboard-2.jpg" data-alt="Timeline of service visits and spending, with sample data" aria-label="Enlarge Car Service Dashboard screenshot 2 of 3"><img src="img/shots/car-service-dashboard-2-thumb.jpg" width="132" height="287" alt="" loading="lazy"></button></li><li><button type="button" class="thumb" data-full="img/shots/car-service-dashboard-3.jpg" data-alt="Ask, with suggested questions about service history and spending" aria-label="Enlarge Car Service Dashboard screenshot 3 of 3"><img src="img/shots/car-service-dashboard-3-thumb.jpg" width="132" height="287" alt="" loading="lazy"></button></li></ul>
       </li>
       <li class="app" id="playlistpair" data-app="PlaylistPair">
-        <div class="app-text">
-          <div class="app-head">
-            <img class="app-icon" src="img/icons/playlistpair-256.png" srcset="img/icons/playlistpair-256.png 256w, img/icons/playlistpair-512.png 512w" sizes="52px" width="52" height="52" alt="">
-            <div class="app-title">
-              <div class="app-title-line">
-                <h3>PlaylistPair</h3>
-                <ul class="pills" aria-label="Platforms and status"><li class="pill">iPhone</li><li class="pill">iPad</li><li class="pill">Mac</li><li class="pill live">On the App Store</li></ul>
-              </div>
-              <p class="subtitle">Dual-pane playlist manager</p>
-            </div>
+        <h3 class="app-h"><button type="button" class="app-row" aria-expanded="false" aria-controls="playlistpair-drawer">
+          <img class="app-icon" src="img/icons/playlistpair-256.png" width="76" height="76" alt="">
+          <span class="app-main"><span class="app-name-line"><span class="app-name">PlaylistPair</span></span><span class="app-line">Two Apple Music playlists side by side, for moving tracks between them.</span></span>
+          <span class="visually-hidden">Runs on iPhone, iPad and Mac.</span><span class="devices" aria-hidden="true"><span class="dev"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.6"/><path d="M10.5 5h3"/></svg><span class="dev-label">iPhone</span></span><span class="dev"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2.5" width="16" height="19" rx="2.4"/><circle cx="12" cy="18.6" r=".5"/></svg><span class="dev-label">iPad</span></span><span class="dev"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4" width="17" height="11.5" rx="1.6"/><path d="M1.5 19.5h21"/><path d="M9.5 15.5l-.6 4M14.5 15.5l.6 4"/></svg><span class="dev-label">Mac</span></span></span>
+          <span class="chev"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button></h3>
+        <div class="drawer" id="playlistpair-drawer" hidden>
+          <div class="drawer-text">
+          <p class="story">Apple Music edits one playlist at a time, so moving tracks between playlists is slow. PlaylistPair will show two playlists side by side, mark tracks already in the target, and copy or move them.</p>
+          <ul class="details"><li>Copy or move tracks, with drag and drop</li><li>Marks tracks already in the target playlist</li><li>Search and sort both playlists</li><li>A move adds to the target before it removes from the source</li></ul>
+          <p class="net"><svg aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="17" r="3"/><path d="M11 17V5l8-2v4"/></svg><span>Talks only to Apple Music · No data collected</span></p>
+          <div class="badges"><a class="badge-link" href="https://apps.apple.com/us/app/playlistpair/id6816734702"><img src="img/badges/download-on-the-app-store-black.svg" width="120" height="40" alt="Download PlaylistPair on the App Store"></a><a class="badge-link" href="https://apps.apple.com/us/app/playlistpair/id6816734702"><img src="img/badges/download-on-the-mac-app-store-black.svg" width="156" height="40" alt="Download PlaylistPair on the Mac App Store"></a></div>
+          <p class="page-links"><a href="https://amolkarnik.github.io/playlist-pair/privacy">Privacy policy<span class="visually-hidden"> for PlaylistPair</span></a> · <a href="https://amolkarnik.github.io/playlist-pair/support">Support<span class="visually-hidden"> for PlaylistPair</span></a></p>
           </div>
-          <p class="blurb"><strong>Apple Music edits one playlist at a time, so moving tracks between playlists is slow.</strong> PlaylistPair will show two playlists side by side, mark tracks already in the target, and copy or move them.</p>
-          <p class="net pink"><svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="17" r="3"/><path d="M11 17V5l8-2v4"/></svg><span>Talks only to Apple Music · No data collected</span></p>
+          <ul class="thumbs" aria-label="PlaylistPair screenshots"><li><button type="button" class="thumb" data-full="img/shots/playlistpair-1.jpg" data-alt="Two playlists side by side" aria-label="Enlarge PlaylistPair screenshot 1 of 3"><img src="img/shots/playlistpair-1-thumb.jpg" width="84" height="182" alt="" loading="lazy"></button></li><li><button type="button" class="thumb" data-full="img/shots/playlistpair-2.jpg" data-alt="Dark mode, with tracks already in the target playlist marked" aria-label="Enlarge PlaylistPair screenshot 2 of 3"><img src="img/shots/playlistpair-2-thumb.jpg" width="84" height="182" alt="" loading="lazy"></button></li><li><button type="button" class="thumb" data-full="img/shots/playlistpair-3.jpg" data-alt="Selected tracks ready to copy to the other playlist" aria-label="Enlarge PlaylistPair screenshot 3 of 3"><img src="img/shots/playlistpair-3-thumb.jpg" width="84" height="182" alt="" loading="lazy"></button></li></ul>
         </div>
-        <div class="badges"><a class="badge-link" href="https://apps.apple.com/us/app/playlistpair/id6816734702"><img src="img/badges/download-on-the-app-store-black.svg" width="120" height="40" alt="Download PlaylistPair on the App Store"></a><a class="badge-link" href="https://apps.apple.com/us/app/playlistpair/id6816734702"><img src="img/badges/download-on-the-mac-app-store-black.svg" width="156" height="40" alt="Download PlaylistPair on the Mac App Store"></a></div>
-        <ul class="thumbs" aria-label="PlaylistPair screenshots"><li><button type="button" class="thumb" data-full="img/shots/playlistpair-1.jpg" data-alt="Two playlists side by side" aria-label="Enlarge PlaylistPair screenshot 1 of 3"><img src="img/shots/playlistpair-1-thumb.jpg" width="132" height="286" alt="" loading="lazy"></button></li><li><button type="button" class="thumb" data-full="img/shots/playlistpair-2.jpg" data-alt="Dark mode, with tracks already in the target playlist marked" aria-label="Enlarge PlaylistPair screenshot 2 of 3"><img src="img/shots/playlistpair-2-thumb.jpg" width="132" height="286" alt="" loading="lazy"></button></li><li><button type="button" class="thumb" data-full="img/shots/playlistpair-3.jpg" data-alt="Selected tracks ready to copy to the other playlist" aria-label="Enlarge PlaylistPair screenshot 3 of 3"><img src="img/shots/playlistpair-3-thumb.jpg" width="132" height="286" alt="" loading="lazy"></button></li></ul>
       </li>
       <li class="app" id="billsviz" data-app="BillsViz">
-        <div class="app-text">
-          <div class="app-head">
-            <img class="app-icon" src="img/icons/billsviz-256.png" srcset="img/icons/billsviz-256.png 256w, img/icons/billsviz-512.png 512w" sizes="52px" width="52" height="52" alt="">
-            <div class="app-title">
-              <div class="app-title-line">
-                <h3>BillsViz</h3>
-                <ul class="pills" aria-label="Platforms and status"><li class="pill">iPhone</li><li class="pill">iPad</li><li class="pill soon">Coming soon</li></ul>
-              </div>
-              <p class="subtitle">Track and visualize your bills</p>
-            </div>
+        <h3 class="app-h"><button type="button" class="app-row" aria-expanded="false" aria-controls="billsviz-drawer">
+          <img class="app-icon" src="img/icons/billsviz-256.png" width="76" height="76" alt="">
+          <span class="app-main"><span class="app-name-line"><span class="app-name">BillsViz</span><span class="pills"><span class="pill soon">Coming soon</span></span></span><span class="app-line">Your recurring bills: what is due, what is coming up and what you have paid.</span></span>
+          <span class="visually-hidden">Runs on iPhone and iPad.</span><span class="devices" aria-hidden="true"><span class="dev"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.6"/><path d="M10.5 5h3"/></svg><span class="dev-label">iPhone</span></span><span class="dev"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2.5" width="16" height="19" rx="2.4"/><circle cx="12" cy="18.6" r=".5"/></svg><span class="dev-label">iPad</span></span></span>
+          <span class="chev"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button></h3>
+        <div class="drawer" id="billsviz-drawer" hidden>
+          <div class="drawer-text">
+          <p class="story">Most bills are on autopay, so it is easy to lose track of what is due and what you have paid. BillsViz will show what is due, what is coming up, and each year&#x27;s spending by month and category.</p>
+          <ul class="details"><li>History by month, by category and against earlier years</li><li>Fill in past payments, even when the price changed</li><li>A Home Screen widget and Siri actions</li><li>Syncs through your own iCloud</li></ul>
+          <p class="net"><svg aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 0 1-.6-8 6 6 0 0 1 11.5 1.5A3.5 3.5 0 0 1 17.5 18z"/><path d="M10 14l2-2 2 2"/></svg><span>Syncs only through your own iCloud · No data collected</span></p>
+          <div class="badges"><p class="soon-text">Coming soon to the App Store</p></div>
+          <p class="page-links"><a href="https://amolkarnik.github.io/billsviz-public/privacy">Privacy policy<span class="visually-hidden"> for BillsViz</span></a> · <a href="https://amolkarnik.github.io/billsviz-public/support">Support<span class="visually-hidden"> for BillsViz</span></a></p>
           </div>
-          <p class="blurb"><strong>Most bills are on autopay, so it is easy to lose track of what is due and what you have paid.</strong> BillsViz will show what is due, what is coming up, and each year&#x27;s spending by month and category.</p>
-          <p class="net amber"><svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 0 1-.6-8 6 6 0 0 1 11.5 1.5A3.5 3.5 0 0 1 17.5 18z"/><path d="M10 14l2-2 2 2"/></svg><span>Syncs only through your own iCloud · No data collected</span></p>
+          <ul class="thumbs" aria-label="BillsViz screenshots"><li><button type="button" class="thumb" data-full="img/shots/billsviz-1.jpg" data-alt="Home screen with what is due and what is coming up, with sample data" aria-label="Enlarge BillsViz screenshot 1 of 3"><img src="img/shots/billsviz-1-thumb.jpg" width="84" height="182" alt="" loading="lazy"></button></li><li><button type="button" class="thumb" data-full="img/shots/billsviz-2.jpg" data-alt="This year&#x27;s spending so far and its monthly pace, with sample data" aria-label="Enlarge BillsViz screenshot 2 of 3"><img src="img/shots/billsviz-2-thumb.jpg" width="84" height="182" alt="" loading="lazy"></button></li><li><button type="button" class="thumb" data-full="img/shots/billsviz-3.jpg" data-alt="All bills grouped by category, with sample data" aria-label="Enlarge BillsViz screenshot 3 of 3"><img src="img/shots/billsviz-3-thumb.jpg" width="84" height="182" alt="" loading="lazy"></button></li></ul>
         </div>
-        <div class="badges"><span class="soon-label">Coming soon</span></div>
-        <ul class="thumbs" aria-label="BillsViz screenshots"><li><button type="button" class="thumb" data-full="img/shots/billsviz-1.jpg" data-alt="Home screen with what is due and what is coming up, with sample data" aria-label="Enlarge BillsViz screenshot 1 of 3"><img src="img/shots/billsviz-1-thumb.jpg" width="132" height="287" alt="" loading="lazy"></button></li><li><button type="button" class="thumb" data-full="img/shots/billsviz-2.jpg" data-alt="This year&#x27;s spending so far and its monthly pace, with sample data" aria-label="Enlarge BillsViz screenshot 2 of 3"><img src="img/shots/billsviz-2-thumb.jpg" width="132" height="287" alt="" loading="lazy"></button></li><li><button type="button" class="thumb" data-full="img/shots/billsviz-3.jpg" data-alt="All bills grouped by category, with sample data" aria-label="Enlarge BillsViz screenshot 3 of 3"><img src="img/shots/billsviz-3-thumb.jpg" width="132" height="287" alt="" loading="lazy"></button></li></ul>
       </li>
-    </ul>
-  </section>
+      </ul>
+    </section>
 
-  <section id="in-the-works" class="section" aria-labelledby="works-title">
-    <h2 id="works-title">In the works</h2>
-    <ul class="works">
-      <li class="work">
-        <img class="app-icon" src="img/icons/runwera-256.png" srcset="img/icons/runwera-256.png 256w, img/icons/runwera-512.png 512w" sizes="56px" width="56" height="56" alt="">
-        <div class="work-text">
-          <h3>Runwera</h3>
-          <p class="subtitle">Flights on your Lock Screen</p>
-          <p class="blurb"><strong>Following a flight usually means an airline app, an account or a subscription.</strong> Runwera will put the flight on the Lock Screen and in the Dynamic Island, with gates, times and the plane&#x27;s position.</p>
-          <p class="net blue"><svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 13.5L3 11l1.5-1.5 8 1L17 6a2 2 0 0 1 3 3l-4.5 4.5 1 8L15 23l-2.5-7.5"/></svg><span>Reads public flight-tracking data · No data collected</span></p>
-        </div>
-      </li>
-      <li class="work">
-        <img class="app-icon" src="img/icons/trustdash-256.png" srcset="img/icons/trustdash-256.png 256w, img/icons/trustdash-512.png 512w" sizes="56px" width="56" height="56" alt="">
-        <div class="work-text">
-          <h3>TrustDash</h3>
-          <p class="subtitle">How assets are titled</p>
-          <p class="blurb"><strong>Owners and beneficiaries for family accounts, property and policies are scattered across statements.</strong> TrustDash will record how each one is titled, show what is missing, and export a PDF summary for an advisor.</p>
-          <p class="net green"><svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 0 1-.6-8 6 6 0 0 1 11.5 1.5A3.5 3.5 0 0 1 17.5 18z"/><path d="M10 14l2-2 2 2"/></svg><span>Syncs only through iCloud · No data collected</span></p>
-        </div>
-      </li>
-    </ul>
-  </section>
+    <section class="works-section" aria-labelledby="works-title">
+      <h2 id="works-title" class="label">In the works</h2>
+      <ul class="works">
+        <li><img src="img/icons/runwera-256.png" width="40" height="40" alt=""><span><span class="work-name">Runwera</span><span class="work-line">Flights on your Lock Screen</span></span></li>
+        <li><img src="img/icons/trustdash-256.png" width="40" height="40" alt=""><span><span class="work-name">TrustDash</span><span class="work-line">How assets are titled</span></span></li>
+      </ul>
+    </section>
   </main>
 
-  <footer class="site-footer" id="contact">
-    <div class="footer-top">
-      <p>Made by Amol. Hosted on GitHub Pages.</p>
-      <p>Questions or problems? Each app's support page has a link to open an issue on GitHub.</p>
-    </div>
-    <div>
-      <h2>Privacy and support pages</h2>
-      <ul class="page-links">
-          <li><span class="name">AmpliWidgets</span><a href="https://amolkarnik.github.io/ampli-widgets/privacy">Privacy<span class="visually-hidden"> policy for AmpliWidgets</span></a><a href="https://amolkarnik.github.io/ampli-widgets/support">Support<span class="visually-hidden"> for AmpliWidgets</span></a></li>
-          <li><span class="name">BillsViz</span><a href="https://amolkarnik.github.io/billsviz-public/privacy">Privacy<span class="visually-hidden"> policy for BillsViz</span></a><a href="https://amolkarnik.github.io/billsviz-public/support">Support<span class="visually-hidden"> for BillsViz</span></a></li>
-          <li><span class="name">Car Service Dashboard</span><a href="https://amolkarnik.github.io/car-service-dashboard/privacy">Privacy<span class="visually-hidden"> policy for Car Service Dashboard</span></a><a href="https://amolkarnik.github.io/car-service-dashboard/support">Support<span class="visually-hidden"> for Car Service Dashboard</span></a></li>
-          <li><span class="name">Grand Prix Schedules</span><a href="https://amolkarnik.github.io/gp-schedules/privacy">Privacy<span class="visually-hidden"> policy for Grand Prix Schedules</span></a><a href="https://amolkarnik.github.io/gp-schedules/support">Support<span class="visually-hidden"> for Grand Prix Schedules</span></a></li>
-          <li><span class="name">PlaylistPair</span><a href="https://amolkarnik.github.io/playlist-pair/privacy">Privacy<span class="visually-hidden"> policy for PlaylistPair</span></a><a href="https://amolkarnik.github.io/playlist-pair/support">Support<span class="visually-hidden"> for PlaylistPair</span></a></li>
-          <li><span class="name">Runwera</span><a href="https://amolkarnik.github.io/runwera-public/privacy">Privacy<span class="visually-hidden"> policy for Runwera</span></a><a href="https://amolkarnik.github.io/runwera-public/support">Support<span class="visually-hidden"> for Runwera</span></a></li>
-          <li><span class="name">Tenfory</span><a href="https://amolkarnik.github.io/tenfory-public/privacy">Privacy<span class="visually-hidden"> policy for Tenfory</span></a><a href="https://amolkarnik.github.io/tenfory-public/support">Support<span class="visually-hidden"> for Tenfory</span></a></li>
-      </ul>
-    </div>
+  <footer class="site-footer" id="about">
+    <h2 class="label">About</h2>
+    <p>Made by Amol. Hosted on GitHub Pages.</p>
+    <p>Questions or problems? Each app's support page has a link to open an issue on GitHub.</p>
     <p class="legal">Apple, the Apple logo, iPhone, iPad and Mac are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store and Mac App Store are service marks of Apple Inc.</p>
   </footer>
 </div>
@@ -219,22 +170,22 @@
 <dialog class="lightbox" id="lightbox" aria-label="Screenshot">
   <div class="lightbox-inner">
     <button type="button" class="lb-btn lb-close" aria-label="Close">
-      <svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1F1B2E" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12"/><path d="M18 6L6 18"/></svg>
+      <svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1F1B16" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12"/><path d="M18 6L6 18"/></svg>
     </button>
     <div class="lightbox-stage">
       <button type="button" class="lb-btn lb-nav lb-prev" aria-label="Previous screenshot">
-        <svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F1B2E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>
+        <svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F1B16" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>
       </button>
       <figure>
-        <img class="lightbox-img" src="" alt="" width="720" height="1565">
+        <img class="lightbox-img" src="" alt="" width="720" height="1564">
         <figcaption aria-live="polite"></figcaption>
       </figure>
       <button type="button" class="lb-btn lb-nav lb-next" aria-label="Next screenshot">
-        <svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F1B2E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+        <svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F1B16" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
       </button>
     </div>
   </div>
 </dialog>
-<script src="js/lightbox.js" defer></script>
+<script src="js/site.js" defer></script>
 </body>
 </html>
