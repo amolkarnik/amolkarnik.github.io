@@ -150,6 +150,49 @@
       </ul>
     </section>
 
+    <section class="tools-section" id="tools" aria-labelledby="tools-title">
+      <h2 id="tools-title" class="label">Tools I built for myself</h2>
+      <p class="section-note">I use these two to build my apps and keep track of them. They aren't in the App Store.</p>
+      <ul class="app-list">
+      <li class="app" id="shipyard" data-app="Shipyard">
+        <h3 class="app-h"><button type="button" class="app-row" aria-expanded="false" aria-controls="shipyard-drawer">
+          <img class="app-icon" src="img/icons/shipyard-256.png" width="76" height="76" alt="">
+          <span class="app-main"><span class="app-name-line"><span class="app-name">Shipyard</span></span><span class="app-line">Buttons that build, install and submit my apps.</span></span>
+          <span class="visually-hidden">Runs on Mac.</span><span class="devices" aria-hidden="true"><span class="dev"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4" width="17" height="11.5" rx="1.6"/><path d="M1.5 19.5h21"/><path d="M9.5 15.5l-.6 4M14.5 15.5l.6 4"/></svg><span class="dev-label">Mac</span></span></span>
+          <span class="chev"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button></h3>
+        <div class="drawer" id="shipyard-drawer" hidden>
+          <div class="drawer-text">
+          <p class="story">Each of my apps has its own scripts to build it, install it and send it to Apple. On the command line, I have to find the right command for the right app every time. Shipyard will list all my apps in one window and run the right script when I press a button.</p>
+          <ul class="details"><li>Builds, tests and installs on my Mac and iPhone</li><li>Uploads to TestFlight and submits for App Store review</li><li>Asks me to confirm each upload, and to type the app's name before a submit</li><li>Shows each app's version, unpushed changes and review status</li></ul>
+          <p class="foot">The screenshots show sample data.</p>
+          <p class="net"><svg aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4" width="17" height="11.5" rx="1.6"/><path d="M1.5 19.5h21"/></svg><span>Runs the scripts on my own Mac · No data collected</span></p>
+          <p class="not-in-store">Not in the App Store</p>
+          </div>
+          <ul class="thumbs wide" aria-label="Shipyard screenshots"><li><button type="button" class="thumb" data-full="img/shots/shipyard-1.jpg" data-alt="The page of one app, with buttons to build, install, upload and submit it, and its TestFlight and App Store status, with made-up apps" aria-label="Enlarge Shipyard screenshot 1 of 2"><img src="img/shots/shipyard-1-thumb.jpg" width="276" height="187" alt="" loading="lazy"></button></li><li><button type="button" class="thumb" data-full="img/shots/shipyard-2.jpg" data-alt="A build that is running, with its two steps and the live log, with a made-up app" aria-label="Enlarge Shipyard screenshot 2 of 2"><img src="img/shots/shipyard-2-thumb.jpg" width="276" height="187" alt="" loading="lazy"></button></li></ul>
+        </div>
+      </li>
+      <li class="app" id="app-status" data-app="App Status">
+        <h3 class="app-h"><button type="button" class="app-row" aria-expanded="false" aria-controls="app-status-drawer">
+          <img class="app-icon" src="img/icons/app-status-256.png" width="76" height="76" alt="">
+          <span class="app-main"><span class="app-name-line"><span class="app-name">App Status</span></span><span class="app-line">The version and review status of all my apps, in a widget.</span></span>
+          <span class="visually-hidden">Runs on iPhone, iPad and Mac.</span><span class="devices" aria-hidden="true"><span class="dev"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.6"/><path d="M10.5 5h3"/></svg><span class="dev-label">iPhone</span></span><span class="dev"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2.5" width="16" height="19" rx="2.4"/><circle cx="12" cy="18.6" r=".5"/></svg><span class="dev-label">iPad</span></span><span class="dev"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4" width="17" height="11.5" rx="1.6"/><path d="M1.5 19.5h21"/><path d="M9.5 15.5l-.6 4M14.5 15.5l.6 4"/></svg><span class="dev-label">Mac</span></span></span>
+          <span class="chev"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+        </button></h3>
+        <div class="drawer" id="app-status-drawer" hidden>
+          <div class="drawer-text">
+          <p class="story">When a new version is waiting for review, checking on it means opening App Store Connect again and again. App Status will show the version and review status of every app in one widget, so I can see what is waiting, what is live and what needs a fix.</p>
+          <ul class="details"><li>Small, medium and large widgets, plus extra large on iPad and Mac</li><li>Up to 9 apps in a widget, with the ones that need attention first</li><li>The app also lists build numbers and the live version, for iPhone, iPad and Mac</li><li>My App Store Connect key stays in the Keychain</li></ul>
+          <p class="foot">The screenshots show sample data.</p>
+          <p class="net"><svg aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15.5" r="4.5"/><path d="M11.2 12.3L20 3.5"/><path d="M16.5 7l3 3"/></svg><span>Only reads from App Store Connect · No data collected</span></p>
+          <p class="not-in-store">Not in the App Store</p>
+          </div>
+          <ul class="thumbs" aria-label="App Status screenshots"><li><button type="button" class="thumb" data-full="img/shots/app-status-1.jpg" data-alt="Home Screen with a large and a medium widget that list each app with its version and review status, with sample data" aria-label="Enlarge App Status screenshot 1 of 2"><img src="img/shots/app-status-1-thumb.jpg" width="84" height="182" alt="" loading="lazy"></button></li><li><button type="button" class="thumb" data-full="img/shots/app-status-2.jpg" data-alt="The app, with the version, build and review status of each app, with sample data" aria-label="Enlarge App Status screenshot 2 of 2"><img src="img/shots/app-status-2-thumb.jpg" width="84" height="182" alt="" loading="lazy"></button></li></ul>
+        </div>
+      </li>
+      </ul>
+    </section>
+
     <section class="works-section" aria-labelledby="works-title">
       <h2 id="works-title" class="label">In the works</h2>
       <ul class="works">

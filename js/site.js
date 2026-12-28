@@ -37,6 +37,7 @@
     index = (i + n) % n;
     var btn = group[index];
     img.src = btn.getAttribute('data-full');
+    img.classList.toggle('wide', btn.closest('.thumbs').classList.contains('wide'));
     img.alt = btn.getAttribute('data-alt') || '';
     caption.textContent = appName + ' · ' + (index + 1) + ' of ' + n;
     dialog.setAttribute('aria-label', appName + ' screenshot ' + (index + 1) + ' of ' + n);
