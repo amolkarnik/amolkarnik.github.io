@@ -1,5 +1,7 @@
 # Apps by Amol
 
+You can see the site at https://amolkarnik.com.
+
 A one-page site that lists my iPhone, iPad and Mac apps. It is plain HTML, CSS and JavaScript, with no framework and no build step.
 
 ## Run it locally
@@ -28,3 +30,7 @@ Then open http://localhost:8742.
 - The fonts (Newsreader and Inter) are in `fonts/`, so a visit will not send anything to Google. They are the Latin files that Google Fonts serves, with their OFL licenses. Characters outside Latin will use a system font.
 - The content security policy in `index.html` allows scripts, styles, images and fonts from this site only. Inline scripts, inline styles and files from other sites will be blocked.
 - The privacy and support links in each app's drawer point to each app's existing pages at `amolkarnik.github.io/<repo>/`.
+
+## Copyright
+
+The app icons and screenshots are © 2026 Amol Karnik. The App Store badges belong to Apple. The fonts have their own licenses in `fonts/`.
