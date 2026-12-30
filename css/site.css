@@ -1,3 +1,18 @@
+/* Fonts: Latin characters only. Inter covers weights 400 to 600, and Newsreader
+   also has optical sizes 6 to 72, which the browser will pick from the text size. */
+@font-face {
+  font-family: 'Inter'; font-style: normal; font-weight: 400 600; font-display: swap;
+  src: url('../fonts/inter-latin.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Newsreader'; font-style: normal; font-weight: 400 600; font-display: swap;
+  src: url('../fonts/newsreader-latin.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Newsreader'; font-style: italic; font-weight: 400; font-display: swap;
+  src: url('../fonts/newsreader-italic-latin.woff2') format('woff2');
+}
+
 :root {
   --bg: #FBF8F1;
   --text: #1F1B16;
